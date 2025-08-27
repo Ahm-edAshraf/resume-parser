@@ -253,7 +253,7 @@ For questions, issues, or contributions:
 
 - 🐛 **Bug Reports**: [GitHub Issues](https://github.com/yourusername/resume-parser/issues)
 - 💡 **Feature Requests**: [GitHub Discussions](https://github.com/yourusername/resume-parser/discussions)
-- 📧 **Contact**: your.email@example.com
+- 📧 **Contact**: ahmedashrafyas@gmail.com
 
 ## ⭐ Acknowledgments
 
