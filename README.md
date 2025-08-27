@@ -30,7 +30,6 @@ A production-ready **Google Colab notebook** that implements a comprehensive NLP
 resume-parser/
 ├── resume_job_matching_nlp.ipynb    # Main Colab notebook
 ├── README.md                        # This file
-└── sample_data/                     # Sample resumes and job descriptions
 ```
 
 ## 🛠️ Tech Stack
